@@ -1,0 +1,24 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# NuGet
+packages/
+*.nupkg
+project.assets.json
+
+# nuget.exe binary
+nuget.exe
+
+# User/IDE files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.vs/
+
+# Error screenshots (local debugging)
+errors/
+
+# Plan notes (local only)
+plan.md
